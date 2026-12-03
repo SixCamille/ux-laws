@@ -1,0 +1,5 @@
+interface:
+  display_name: "UX Laws"
+  short_description: "Audit UX fondé sur la psychologie cognitive"
+  brand_color: "#10272D"
+  default_prompt: "Utilise $ux-laws pour auditer cette interface et proposer des améliorations UX concrètes et prioritaires."
