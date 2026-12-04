@@ -13,7 +13,7 @@ Utiliser cette référence uniquement lorsque l'utilisateur demande une inspirat
 
 ## Adapter sans copier
 
-1. Définir une palette propre au projet avec les mêmes rôles (fond, surface, texte, texte atténué, 2 à 4 accents), mais d'autres valeurs et combinaisons.
+1. Définir une palette propre au projet avec les mêmes rôles — fond, surface, texte, texte atténué, 2 à 4 accents — mais d'autres valeurs et combinaisons.
 2. Créer un vocabulaire d'illustrations original à partir de formes simples. Ne pas retracer les cartes, symboles ou compositions du site source.
 3. Conserver la hiérarchie éditoriale : promesse courte, contexte utile, puis cartes ou sections explorables.
 4. Utiliser la couleur pour distinguer ou mémoriser, jamais comme unique porteur de sens.
